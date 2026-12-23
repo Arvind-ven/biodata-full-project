@@ -1,0 +1,5 @@
+{
+  "name": "student/biodata-lab",
+  "description": "Web Technology Laboratory bio-data project",
+  "require": {"dompdf/dompdf": "^3.1"}
+}
